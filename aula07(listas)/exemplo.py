@@ -17,5 +17,3 @@ print(list_meses[:5]) # imprime do inicio ate o 4
 print(list_meses[0:6:2]) # imprime da posição pulando uma casa ate o 5
 print(list_meses[0:7:3]) # imprime da posição pulando duas casas ate o 6
 
-
-
